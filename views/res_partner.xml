@@ -127,11 +127,13 @@
                 <br invisible="distrito_id == False"/>
 
                 
-                <field name="barrio_id" string="Barrio" placeholder="Barrio" domain="[('distrito_id', '=',distrito_id)]"
+                <field name="barrio_id" string="Barrio Codigo" placeholder="Barrio" domain="[('distrito_id', '=',distrito_id)]"
                     options="{'no_create': True, 'no_create_edit': True, 'no_open': True}"
                     invisible="distrito_id == False" />
                     <!-- attrs="{'invisible':[('distrito_id', '=', False) ]}" /> -->
-                
+
+                <field name="barrio_str" string="Barrio" placeholder="Barrio Nombre"
+                    invisible="distrito_id == False" />
                 <!--
                 <span attrs="{'invisible':[('barrio_id_comments', '=', False) ]}"> - </span>
                 -->

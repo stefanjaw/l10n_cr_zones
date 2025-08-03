@@ -14,5 +14,6 @@ class ResPartner(models.Model):
     distrito_id_comments = fields.Char(related='distrito_id.comments')
 
     barrio_id = fields.Many2one("res.country.barrio", string="Barrio")
+    barrio_str = fields.Char(string="Barrio Texto")
     barrio_id_comments = fields.Char(related='barrio_id.comments')
     
