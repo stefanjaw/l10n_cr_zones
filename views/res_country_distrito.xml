@@ -26,14 +26,14 @@
         <field name="name">res.country.distrito.tree</field>
         <field name="model">res.country.distrito</field>
         <field name="arch" type="xml">
-            <tree string="distrito" create="true" delete="true">
+            <list string="distrito" create="true" delete="true">
                 <field name="name"/>
                 <field name="code"/>
                 <field name="canton_id"/>
                 <field name="state_id"/>
                 <field name="country_id"/>
                 
-            </tree>
+            </list>
         </field>
     </record>
     
@@ -55,7 +55,7 @@
     <record id="action_distrito" model="ir.actions.act_window">
         <field name="name">Distrito</field>
         <field name="res_model">res.country.distrito</field>
-        <field name="view_mode">tree,form</field>
+        <field name="view_mode">list,form</field>
         <field name="domain">[]</field>
         <field name="context">{}</field>
     </record>

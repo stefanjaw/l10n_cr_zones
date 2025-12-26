@@ -25,12 +25,12 @@
         <field name="name">res.country.canton.tree</field>
         <field name="model">res.country.canton</field>
         <field name="arch" type="xml">
-            <tree string="Canton" create="true" delete="true">
+            <list string="Canton" create="true" delete="true">
                 <field name="name"/>
                 <field name="code"/>
                 <field name="state_id"/>
                 <field name="country_id"/>
-            </tree>
+            </list>
         </field>
     </record>
    
@@ -51,7 +51,7 @@
     <record id="action_canton" model="ir.actions.act_window">
         <field name="name">Canton</field>
         <field name="res_model">res.country.canton</field>
-        <field name="view_mode">tree,form</field>
+        <field name="view_mode">list,form</field>
         <field name="domain">[]</field>
         <field name="context">{}</field>
     </record>
